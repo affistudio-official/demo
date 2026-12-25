@@ -1,0 +1,28 @@
+# Afnan Shams (afnanshams.com)
+
+> Afnan Shams (also known as Afnan Malik) is an 18-year-old website, mobile app, game, and software developer and serial entrepreneur based in Delhi, India. Coding since age 12 (6+ years building), he has built 50+ projects and founded four tech ventures: AffiDev.in, AffiStudio, HighfyLead, and HighfyShop.
+
+## Pages
+- [Home](https://afnanshams.com/): Bio, developer stats, featured shipped projects, technical capabilities, ventures, engineering workflow, and FAQ.
+- [Projects & Stack](https://afnanshams.com/projects.html): Searchable portfolio of 9 shipped web, mobile app, AI SaaS, and software projects plus a 4-step delivery workflow.
+- [Work With Me](https://afnanshams.com/work-with-me.html): Project brief intake for websites, apps, games, and AI integrations, plus team recruitment.
+- [Tech Quiz](https://afnanshams.com/quiz.html): Interactive developer knowledge quiz across Web & Full-Stack, Mobile Apps, AI & SaaS, and Games & Engineering.
+
+## Core Services & Stack
+- Web Development: React, Next.js, Node.js, ASP.NET Core MVC, Webflow, WordPress
+- Mobile App Development: Flutter, React Native, native Android (Java) & iOS
+- Game Development: Unity, Godot, Mobile & WebGL 2D/3D games
+- AI Integration & SaaS: OpenAI, LangChain, workflow automation, lead-generation tools
+
+## Ventures
+- AffiDev.in (https://affidev.in): International website & mobile app development software company based in Jafarabad, Delhi, India (500+ delivered websites and apps).
+- AffiStudio: Creative design systems, interactive frontends, and brand platforms.
+- HighfyLead: AI-powered automated business lead generation software.
+- HighfyShop: Modern e-commerce storefront and commerce tools.
+
+## Direct Contact
+- Email: hey@afnanshams.com / info@affidev.in
+- Phone / WhatsApp: +91 9217034272
+- LinkedIn: https://www.linkedin.com/in/muhd-afnan-534127400/
+- Instagram: https://instagram.com/afnxnmalik
+

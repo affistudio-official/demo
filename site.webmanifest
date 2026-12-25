@@ -1,0 +1,18 @@
+{
+  "name": "Afnan Shams — Website, App & Software Developer",
+  "short_name": "Afnan Shams",
+  "description": "Portfolio of Afnan Shams (Afnan Malik), full-stack website, mobile app, game, and AI software developer & founder of AffiDev.in from Delhi, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0b0e",
+  "theme_color": "#0a0b0e",
+  "icons": [
+    {
+      "src": "assets/img/afnan-hero.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
+

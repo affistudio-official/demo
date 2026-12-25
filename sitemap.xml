@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://afnanshams.com/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://afnanshams.com/assets/img/afnan-hero.jpg</image:loc>
+      <image:title>Afnan Shams — Website, App and Software Developer</image:title>
+      <image:caption>Editorial studio portrait of Afnan Shams, software developer and founder of AffiDev.in in Delhi, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://afnanshams.com/assets/img/afnan-studio.jpg</image:loc>
+      <image:title>Afnan Shams in Software Development Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://afnanshams.com/assets/img/afnan-software.jpg</image:loc>
+      <image:title>Afnan Shams — Custom Software, Mobile App and AI Development</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://afnanshams.com/assets/img/og-cover.jpg</image:loc>
+      <image:title>Afnan Shams Portfolio Cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://afnanshams.com/projects.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://afnanshams.com/work-with-me.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://afnanshams.com/quiz.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
+
